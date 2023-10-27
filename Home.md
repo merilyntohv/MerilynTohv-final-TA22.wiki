@@ -5,3 +5,13 @@ TTK Grupp pakub katusepaigalduse teenust. Peamisteks tegevusaladeks on valts- ja
 Koostööpartnerid
 - Roofit.Solar
 - Ruukki
+
+# Kes on veebilehe sihtgrupp?
+
+# Mis on kodulehe eesmärk?
+
+# Mida soovitakse lehel kuvada?
+
+# Milline funktsionaalsus loodaval kodulehel peaks olema?
+
+# Milline peaks olema disain?
