@@ -6,12 +6,12 @@ Koostööpartnerid
 - Roofit.Solar
 - Ruukki
 
-****Kes on veebilehe sihtgrupp?
+**Kes on veebilehe sihtgrupp?**
 
-****Mis on kodulehe eesmärk?
+**Mis on kodulehe eesmärk?**
 
-****Mida soovitakse lehel kuvada?
+**Mida soovitakse lehel kuvada?**
 
-****Milline funktsionaalsus loodaval kodulehel peaks olema?
+**Milline funktsionaalsus loodaval kodulehel peaks olema?**
 
-****Milline peaks olema disain?
+**Milline peaks olema disain?**
