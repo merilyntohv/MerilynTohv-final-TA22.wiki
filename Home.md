@@ -7,6 +7,7 @@ Koostööpartnerid
 - Ruukki
 
 **Kes on veebilehe sihtgrupp?**
+- Kõik ostujõulised majaomanikud 
 
 **Mis on kodulehe eesmärk?**
 - Kasvatada ettevõtte nähtavust üle Eesti.
@@ -19,6 +20,7 @@ Koostööpartnerid
 - Kontaktid
 - Tehtud tööd
 - Kontaktivorm (mis väljad peavad olema?)
+- Võimalikud tööpakkumised
 
 **Milline funktsionaalsus loodaval kodulehel peaks olema?**
 
