@@ -10,9 +10,15 @@ Koostööpartnerid
 
 **Mis on kodulehe eesmärk?**
 - Kasvatada ettevõtte nähtavust üle Eesti.
-- 
+- Juurde tuua lisakliente
 
 **Mida soovitakse lehel kuvada?**
+- Ettevõtte tutvustus
+- Pakutavad teenused
+- Partnerite tutvustus
+- Kontaktid
+- Tehtud tööd
+- Kontaktivorm (mis väljad peavad olema?)
 
 **Milline funktsionaalsus loodaval kodulehel peaks olema?**
 
