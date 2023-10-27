@@ -9,6 +9,8 @@ Koostööpartnerid
 **Kes on veebilehe sihtgrupp?**
 
 **Mis on kodulehe eesmärk?**
+- Kasvatada ettevõtte nähtavust üle Eesti.
+- 
 
 **Mida soovitakse lehel kuvada?**
 
