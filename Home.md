@@ -66,7 +66,7 @@ Teenused - kas ühel lehel nii Roofit kui lihtsalt katusepaigaldus või eraldi
 ### Kontakt
 Dropdown > tööpakkumised > kontakt
 
-- Kontaktivorm
+Kontaktivorm
 - Nimi
 - E-post
 - Telefoninumber
