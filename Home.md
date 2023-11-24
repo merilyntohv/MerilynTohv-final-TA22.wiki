@@ -2,23 +2,23 @@
 TTK Grupp pakub katusepaigalduse teenust. Peamisteks tegevusaladeks on valts- ja classic profiilide paigaldamine. Lisaks sellel teeb ettevõte koostööd Roofit.Solar ja Ruukki Products AS-ga, et pakkuda klientidele kvaliteetset toodet ja eristuda lamineeritud päikesepaneeli lahendusega.
 
 ## Koostööpartnerid
-Roofit.Solar
-Ruukki
+* Roofit.Solar
+* Ruukki
 ## Kes on veebilehe sihtgrupp?
-Kõik ostujõulised majaomanikud
-Ärikleindid, nt väikesadamad, koolid, ühiskasutatavad hooned
+* Kõik ostujõulised majaomanikud
+* Ärikleindid, nt väikesadamad, koolid, ühiskasutatavad hooned
 ## Mis on kodulehe eesmärk?
-Kasvatada ettevõtte nähtavust üle Eesti.
-Juurde tuua kliente
+* Kasvatada ettevõtte nähtavust üle Eesti.
+* Juurde tuua kliente
 ## Mida soovitakse lehel kuvada?
-Ettevõtte tutvustus
-Pakutavad teenused - integreeritud päikesepaneelid, katusetööd, materjali müük
-Kas sa soovid mingeid tooteid ka kuvada lehel? Jah, ruukki profiilid, roofit paneelid, lisaplekid
-Partnerite tutvustus (esilehele logod)
-Kontaktid
-Tehtud tööd
-Kontaktivorm (mis väljad peavad olema?) - nimi, number, e-post, objekti aadress, projekti tüüp
-Võimalikud tööpakkumised  JAH
+* Ettevõtte tutvustus
+* Pakutavad teenused - integreeritud päikesepaneelid, katusetööd, materjali müük
+* Kas sa soovid mingeid tooteid ka kuvada lehel? Jah, ruukki profiilid, roofit paneelid, lisaplekid
+* Partnerite tutvustus (esilehele logod)
+* Kontaktid
+* Tehtud tööd
+* Kontaktivorm (mis väljad peavad olema?) - nimi, number, e-post, objekti aadress, projekti tüüp
+* Võimalikud tööpakkumised  JAH
 ## Milline funktsionaalsus loodaval kodulehel peaks olema?
 Leht kahes keeles EE ja EN
 
@@ -31,14 +31,14 @@ https://roofit.solar/et/
 
 
 ## Tehnilised vajadused
-Kui tihti kodulehe sisu uuendatakse?  Poole aasta intervalliga:)
-Mida uuendatakse? Pildid, tooted
-Kas tahad ise uuendada või jään seda ise tegema? Merilyn;)
-Kas tulevikus lisandub mõni funktsionaalsus? Mingi kalkulaator materjali arvutamiseks vms? Ei tea veel :D
-Google otsingumootori jaoks SEO
-Sisutekstid - kas olemas või aitan koostada? Koostan
-Küsimus mulle endale - millise raamistikuga mõistlik teha oleks? 
-Mitu katust sa renoveerinud oled? Mitu katust solariga teinud?  18 aastat katuseid.
+* Kui tihti kodulehe sisu uuendatakse?  Poole aasta intervalliga:)
+* Mida uuendatakse? Pildid, tooted
+* Kas tahad ise uuendada või jään seda ise tegema? Merilyn;)
+* Kas tulevikus lisandub mõni funktsionaalsus? Mingi kalkulaator materjali arvutamiseks vms? Ei tea veel :D
+* Google otsingumootori jaoks SEO
+* Sisutekstid - kas olemas või aitan koostada? Koostan
+* Küsimus mulle endale - millise raamistikuga mõistlik teha oleks? 
+* Mitu katust sa renoveerinud oled? Mitu katust solariga teinud?  18 aastat katuseid.
 
 ## Lehe ülesehitus
 ### Pealeht
@@ -52,23 +52,23 @@ Teenused - kas ühel lehel nii Roofit kui lihtsalt katusepaigaldus või eraldi
 2. Liistprofiilide ja erikujuliste lisaplekkide valmistamine ja müük
 3. Integreeritud päikesepaneelide terviklahenduse müük ja paigaldus
 ### Päikesepaneelid
-Tutvustus Roofit.Solar
-Paigaldus
-Toodete müük
-CTA
+* Tutvustus Roofit.Solar
+* Paigaldus
+* Toodete müük
+* CTA
 ### Katusetööd
-Katuse terviklahendus vastavalt kliendi soovile (võtmed kätte katusetööd)
-Tutvustus
-CTA
+* Katuse terviklahendus vastavalt kliendi soovile (võtmed kätte katusetööd)
+* Tutvustus
+* CTA
 ### Tehtud tööd
-Galerii
+* Galerii
 
 ### Kontakt
 Dropdown > tööpakkumised > kontakt
 
-Kontaktivorm
-Nimi
-E-post
-Telefoninumber
-Objekti aadress
-Projekti tüüp (uue hoone ehitus, vana renoveerimine)
+- Kontaktivorm
+- Nimi
+- E-post
+- Telefoninumber
+- Objekti aadress
+- Projekti tüüp (uue hoone ehitus, vana renoveerimine)
