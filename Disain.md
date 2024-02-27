@@ -6,7 +6,7 @@ https://coolors.co/
 https://heroicons.com/
 Figmas iconify plugin
 
-FIGMA DISAIN - https://www.figma.com/file/trzwILKoQMOeLykCubwp4K/TTK?type=design&node-id=0-1&mode=design&t=CXLlKJ0AWdVS0ed4-0 
+### **FIGMA DISAIN** - https://www.figma.com/file/trzwILKoQMOeLykCubwp4K/TTK?type=design&node-id=0-1&mode=design&t=CXLlKJ0AWdVS0ed4-0 
 
 ## Roofit Solar partner quidelines
 Manuses on Roofit.Solar official partner logod, mille võite oma kodulehele lisada. Kui võimalik, siis palun logo linkida meie kodulehele https://roofit.solar/et/. 
