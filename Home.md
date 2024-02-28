@@ -34,10 +34,10 @@ https://roofit.solar/et/
 * Kui tihti kodulehe sisu uuendatakse?  Poole aasta intervalliga:)
 * Mida uuendatakse? Pildid, tooted
 * Kas tahad ise uuendada või jään seda ise tegema? Merilyn;)
-* Kas tulevikus lisandub mõni funktsionaalsus? Mingi kalkulaator materjali arvutamiseks vms? Ei tea veel :D
+* Kas tulevikus lisandub mõni funktsionaalsus? Mingi kalkulaator materjali arvutamiseks vms? Ei tea veel
 * Google otsingumootori jaoks SEO
 * Sisutekstid - kas olemas või aitan koostada? Koostan
-* Küsimus mulle endale - millise raamistikuga mõistlik teha oleks? 
+* Küsimus mulle endale - millise raamistikuga mõistlik teha oleks? Statamic
 * Mitu katust sa renoveerinud oled? Mitu katust solariga teinud?  18 aastat katuseid.
 
 ## Lehe ülesehitus
