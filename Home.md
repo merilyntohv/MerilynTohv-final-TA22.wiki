@@ -72,3 +72,4 @@ Kontaktivorm
 - Telefoninumber
 - Objekti aadress
 - Projekti tüüp (uue hoone ehitus, vana renoveerimine)
+- Projektifailid
